@@ -1,5 +1,5 @@
 ## Kernel requirements
-Currently the following kernel option is required in order to use lxc containers on SailfishOS:
+The following kernel option is required in order to use lxc containers on SailfishOS:
 ```
 CONFIG_DEVPTS_MULTIPLE_INSTANCES=y
 ```
