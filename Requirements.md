@@ -17,3 +17,7 @@ We found requirements already presents on newer sailfish's devices such as: XA2,
 **lxc-templates-desktop** package currently require the following dependencies from sailfishos repository:
  - lxc
  - lxc-templates
+
+## References
+ - https://unix.stackexchange.com/a/449362
+ - https://unix.stackexchange.com/a/492849
