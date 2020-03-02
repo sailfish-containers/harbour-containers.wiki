@@ -28,9 +28,9 @@ You can start your freshly created container with:
 # lxc-start -n mycontainer
 ```
 
-## Get container's informations
+## Get container's information
 
-It is possible to get some useful informations about your container such as state, pid, cpu usage, memory usage and kmem usage as follows:
+It is possible to get useful information about your container such as state, pid, cpu usage, memory usage and kmem usage as follows:
 
 ```
 # lxc-info -n mycontainer
