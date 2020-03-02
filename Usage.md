@@ -68,7 +68,7 @@ You can then restore your container state with:
 
 ## Create a snapshot of your container
 
-You can then restore your container state with:
+You can save the current state of your container as a snapshot to restore it later or create new containers from it:
 
 ```
 # lxc-snapshot -n mycontainer mysnapshotname
@@ -82,7 +82,7 @@ You can then restore your container state with:
 
 ## Restore a snapshot of your container
 
-To restore a previous state of your container (and overwrite the current state):
+To restore a previous snapshot (beware, this will overwrite the current state of your container unless you created another snapshot of it):
 
 ```
 # lxc-snapshot -n mycontainer -r mysnapshotname
