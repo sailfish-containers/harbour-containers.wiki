@@ -60,7 +60,7 @@ It is possible to freeze containers in order to save battery life when unused as
 
 ## Unfreeze your container
 
-You can then restore your container state with:
+You can then restore your session with:
 
 ```
 # lxc-unfreeze -n mycontainer
