@@ -10,6 +10,7 @@ You can check if your port currently support containers with:
 ls -lha /dev/pts/
 ```
 LXC enabled devices will see a **/dev/pts/ptmx** entry.
+
 We found requirements already presents on newer sailfish's devices such as: XA2, F(X)Tec Pro1 
 
 ## SailfishOS requirements
