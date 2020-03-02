@@ -66,6 +66,34 @@ You can then restore your container state with:
 # lxc-unfreeze -n mycontainer
 ```
 
+## Create a snapshot of your container
+
+You can then restore your container state with:
+
+```
+# lxc-snapshot -n mycontainer mysnapshotname
+```
+
+## List snapshots for your container
+
+```
+# lxc-snapshot -n mycontainer -L
+```
+
+## Restore a snapshot of your container
+
+To restore a previous state of your container (and overwrite the current state):
+
+```
+# lxc-snapshot -n mycontainer -r mysnapshotname
+```
+
+Optionally, you can create a new container from the snapshot with the following command instead of altering the parent container (not tested):
+
+```
+# lxc-snapshot -n mycontainer -r mysnapshotname -N mycontainer2
+```
+
 ## Destroy your container
 
 ```
