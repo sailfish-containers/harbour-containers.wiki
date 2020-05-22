@@ -88,7 +88,7 @@ To restore a previous snapshot (beware, this will overwrite the current state of
 # lxc-snapshot -n mycontainer -r mysnapshotname
 ```
 
-Optionally, you can create a new container from the snapshot with the following command instead of altering the parent container (not tested):
+Optionally, you can create a new container from the snapshot with the following command instead of altering the parent container:
 
 ```
 # lxc-snapshot -n mycontainer -r mysnapshotname -N mycontainer2
