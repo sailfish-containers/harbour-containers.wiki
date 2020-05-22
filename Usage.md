@@ -73,6 +73,7 @@ You can save the current state of your container as a snapshot to restore it lat
 ```
 # lxc-snapshot -n mycontainer mysnapshotname
 ```
+Your first snapshot will be stored in a folder named `snap0` in `/var/lib/lxc/mycontainer/snaps`. Additional snapshots will create new folders named `snap1`, `snap2`, *etc.*
 
 ## List snapshots for your container
 
@@ -85,14 +86,16 @@ You can save the current state of your container as a snapshot to restore it lat
 To restore a previous snapshot (beware, this will overwrite the current state of your container unless you created another snapshot of it):
 
 ```
-# lxc-snapshot -n mycontainer -r mysnapshotname
+# lxc-snapshot -n mycontainer -r snapX
 ```
+`snapX` is the name of the folder associated with the snapshot. The `-r` argument needs the folder name of the snapshot instead of the `mysnapshot` name you gave you snapshot when creating it. Use `lxc-snapshot -n mycontainer -L` to carefully check the correspondence between folder names and snapshot names.
 
 Optionally, you can create a new container from the snapshot with the following command instead of altering the parent container:
 
 ```
-# lxc-snapshot -n mycontainer -r mysnapshotname -N mycontainer2
+# lxc-snapshot -n mycontainer -r snapX -N mycontainer2
 ```
+`snapX` is the name of the folder associated with the snapshot. See above.
 
 ## Destroy your container
 
