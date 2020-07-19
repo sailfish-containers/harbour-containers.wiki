@@ -3,15 +3,16 @@ The following kernel option is required in order to use lxc containers on Sailfi
 ```
 CONFIG_DEVPTS_MULTIPLE_INSTANCES=y
 ```
-In addition '-o newinstance' mount option is required while mounting devpts.
+newer kernels (>4.4) may not have such option, in this case take a look at [#2](https://github.com/sailfish-containers/lxc-templates-desktop/issues/2).
 
-You can check if your port currently support containers with:
+It is possible to check if your kernel support containers with:
 ```
 ls -lha /dev/pts/
 ```
-LXC enabled devices will see a **/dev/pts/ptmx** entry.
+LXC enabled devices should see a **/dev/pts/ptmx** entry.
 
-We found requirements already satisfied on newer sailfishOS devices such as: XA2, F(X)Tec Pro1 
+Requirements are usually met out of the box on newer SailfishOS ports (android-base >= 9),
+such as: Xperia XA2, Xperia X10 and F(X)Tec Pro1 
 
 ## SailfishOS requirements
 
