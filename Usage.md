@@ -11,7 +11,7 @@ The download template will show you a list of distributions, versions and archit
 It is possible to skip shell interaction by providing parameters to sfos-download as shown below:
 
 ```
-# lxc-create -t sfos-downlaod -n mycontainer -- --arch armhf --dist debian --release sid
+# lxc-create -t sfos-download -n mycontainer -- --arch armhf --dist debian --release sid
 ```
 
 For your first LXC experience, we recommend using a recent supported release, such as "debian sid/bullseye", "ubuntu bionic/cosmic".
