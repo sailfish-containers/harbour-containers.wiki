@@ -1,4 +1,6 @@
-## Creating a container
+All `lxc` commands should be run as root using `devel-su`.
+
+ ## Creating a container
 
 Creating a linux container on sailfishOS is as simple as:
 
