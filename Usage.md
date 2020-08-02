@@ -1,4 +1,4 @@
-All `lxc` commands should be run as root using `devel-su`.
+All `lxc` commands below should be run as root using `devel-su`.
 
  ## Creating a container
 
