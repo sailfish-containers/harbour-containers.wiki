@@ -10,7 +10,7 @@ Once lxc package is installed, it is possible to check the current kernel for lx
 ```
 if something is reported  as "required" on lxc-checkconfig then you need to recompile your device's kernel including the required options.
 
-newer kernels (>4.4) may not have:
+Newer kernels (>4.4) may not have:
 ```
 CONFIG_DEVPTS_MULTIPLE_INSTANCES=y
 ```
