@@ -1,10 +1,10 @@
 ## Kernel requirements
-According to [linuxcontainers.org](https://linuxcontainers.org/lxc/getting-started/), Linux kernel >= 3.8 is required, in addition some kernel's options need to be enabled.
+According to [linuxcontainers.org](https://linuxcontainers.org/lxc/getting-started/), Linux kernel >= 3.8 is required, in addition some kernel options need to be enabled.
 
 Kernel requirements are usually met out of the box on newer SailfishOS ports (android-base >= 9),
 such as: Xperia XA2, Xperia X10 and F(X)Tec Pro1 
 
-Once lxc's package is installed, it is possible to check the current kernel for lxc support using lxc-checkconfig:
+Once lxc package is installed, it is possible to check the current kernel for lxc support using lxc-checkconfig:
 ```
 # lxc-checkconfig
 ```
