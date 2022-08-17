@@ -1,5 +1,5 @@
 <del>**lxc-templates-desktop** includes</del> [harbour-containers](https://github.com/sailfish-containers/harbour-Containers) includes some scripts meant to setup and start X desktop sessions inside containers. 
-These scripts can be found on guest's /mnt/guest directory, currently only debian based systems are supported (debian, ubuntu, mint, kali, devuan).
+These scripts can be found on guest's /mnt/guest directory, currently only Debian-based systems are supported (debian, ubuntu, mint, kali, devuan).
 
 ## Setup desktop
 
@@ -16,7 +16,7 @@ Note: a patched version of Xwayland is required in order to get touch screen wor
 Desktop sessions require a wayland display socket inside /run/display/ directory, named "**wayland-container-[ID]**", it is possible to create it using [qxcompositor](https://github.com/kabouik/qxcompositor) as follows:
 
 ```
-# qxcompositor --wayland-socket-name ../../display/wayland-container-0 &
+$ qxcompositor --wayland-socket-name ../../display/wayland-container-0 &
 ```
 
 It is possible then to start a desktop session passing the wayland display's id (in this case 0) as follows:
