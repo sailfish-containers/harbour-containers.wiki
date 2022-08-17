@@ -13,7 +13,7 @@ Note: a patched version of Xwayland is required in order to get touch screen wor
 
 ## Start desktop
 
-Desktop sessions require a wayland display socket inside /run/display/ directory, named "**wayland-container-[ID]**", it is possible to create it using [qxcompositor](https://github.com/kabouik/qxcompositors) as follows:
+Desktop sessions require a wayland display socket inside /run/display/ directory, named "**wayland-container-[ID]**", it is possible to create it using [qxcompositor](https://github.com/kabouik/qxcompositor) as follows:
 
 ```
 # qxcompositor --wayland-socket-name ../../display/wayland-container-0 &
