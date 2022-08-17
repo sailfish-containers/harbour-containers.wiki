@@ -1,4 +1,4 @@
-<del>**lxc-templates-desktop** includes</del> [harbour-containers](https://github.com/sailfish-containers/harbour-Containers) includes some scripts meant to setup and start X desktop sessions inside containers. 
+[harbour-containers](https://github.com/kabouik/harbour-containers) includes some scripts meant to setup and start X desktop sessions inside containers. 
 These scripts can be found on guest's /mnt/guest directory, currently only Debian-based systems are supported (debian, ubuntu, mint, kali, devuan).
 
 ## Setup desktop
