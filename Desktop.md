@@ -9,7 +9,7 @@ This script is meant to help configuring network and xfce4 environment on contai
 # lxc-attach -n mycontainer /mnt/guest/setup_desktop.sh
 ```
 
-Note: a patched version of Xwayland is required in order to get touch screen working on desktops, setup_desktop.sh will automatically build it from sources and download it from https://github.com/sailfish-containers/xserver/releases if building failed.
+Note: a patched version of Xwayland is required in order to get touch screen working on desktops, `setup_desktop.sh` will automatically build it from sources and download it from https://github.com/sailfish-containers/xserver/releases if building failed.
 
 ## Start desktop
 
